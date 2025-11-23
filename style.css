@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  text-align: center;
+  background-color: #f7f7ff;
+  margin-top: 100px;
+}
+#price {
+  color: #6f7390;
+  font-weight: 700;
+  font-family: sans-serif;
+}
+.main {
+  margin-top: 50px;
+}
+.Basic {
+  background-color: white;
+  display: inline-block;
+  border-radius: 10px;
+  padding: 65px;
+}
+.title1 {
+  color: #6b6b83;
+  font-family: "Lucida Sans";
+  font-weight: 700;
+  font-size: 15px;
+}
+.price1 {
+  color: #4c4f60;
+  font-weight: 700;
+  font-size: 70px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 20px;
+}
+.icon1 {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Lucida Sans";
+}
+.sp1 {
+  color: rgb(107, 107, 131);
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 15px;
+}
+.button1 {
+  background-color: rgb(114, 118, 225);
+  color: white;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  margin-top: 40px;
+}
+
+.Professional {
+  background-color: rgb(155, 159, 238);
+  display: inline-block;
+  border-radius: 10px;
+  padding: 85px;
+}
+.title2 {
+  color: white;
+  font-family: "Lucida Sans";
+  font-weight: 700;
+  font-size: 15px;
+}
+.price2 {
+  color: white;
+  font-weight: 700;
+  font-size: 70px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 20px;
+}
+.icon2 {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Lucida Sans";
+}
+.sp2 {
+  color: white;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 15px;
+}
+.button2 {
+  color: #7276e1;
+  background-color: white;
+  border-color: white;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  margin-top: 40px;
+}
+.Master {
+  background-color: white;
+  display: inline-block;
+  border-radius: 10px;
+  padding: 65px;
+}
+.title3 {
+  color: #6b6b83;
+  font-family: "Lucida Sans";
+  font-weight: 700;
+  font-size: 15px;
+}
+.price3 {
+  color: #4c4f60;
+  font-weight: 700;
+  font-size: 70px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 20px;
+}
+.icon3 {
+  font-weight: 700;
+  font-size: 40px;
+  font-family: "Lucida Sans";
+}
+.sp3 {
+  color: rgb(107, 107, 131);
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 15px;
+}
+.button3 {
+  background-color: rgb(114, 118, 225);
+  color: white;
+  font-family: sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  margin-top: 40px;
+}
